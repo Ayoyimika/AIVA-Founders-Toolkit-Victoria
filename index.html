@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Founder's Toolkit</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Founders Toolkit</h1>
+            <p class="subtitle">Start to collect feedback on my problem.</p>
+        </header>
+
+        <main>
+            <form id="feedbackForm">
+                <!-- Problem Statement Section -->
+                <section class="form-section">
+                    <h2>My Business Problem</h2>
+                    <div class="form-group">
+                        <label for="problem">Describe your business problem</label>
+                        <textarea 
+                            id="problem" 
+                            name="problem" 
+                            placeholder="Describe the problem you're solving..."
+                            required
+                            rows="5"
+                        ></textarea>
+                    </div>
+                </section>
+
+                <!-- Stakeholder 1 Section -->
+                <section class="form-section">
+                    <h2>Stakeholder 1 Feedback</h2>
+                    <div class="form-group">
+                        <label for="s1q1">Does this problem resonate with them?</label>
+                        <textarea 
+                            id="s1q1" 
+                            name="s1q1" 
+                            placeholder="Their response..."
+                            required
+                            rows="3"
+                        ></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="s1q2">What aspects do they think matter most?</label>
+                        <textarea 
+                            id="s1q2" 
+                            name="s1q2" 
+                            placeholder="Their response..."
+                            required
+                            rows="3"
+                        ></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="s1q3">What questions or concerns come to mind?</label>
+                        <textarea 
+                            id="s1q3" 
+                            name="s1q3" 
+                            placeholder="Their response..."
+                            required
+                            rows="3"
+                        ></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="s1q4">What are you missing about this problem?</label>
+                        <textarea 
+                            id="s1q4" 
+                            name="s1q4" 
+                            placeholder="Their response..."
+                            required
+                            rows="3"
+                        ></textarea>
+                    </div>
+                </section>
+
+                <!-- Stakeholder 2 Section -->
+                <section class="form-section">
+                    <h2>Stakeholder 2 Feedback</h2>
+                    <div class="form-group">
+                        <label for="s2q1">Does this problem resonate with them?</label>
+                        <textarea 
+                            id="s2q1" 
+                            name="s2q1" 
+                            placeholder="Their response..."
+                            required
+                            rows="3"
+                        ></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="s2q2">What aspects do they think matter most?</label>
+                        <textarea 
+                            id="s2q2" 
+                            name="s2q2" 
+                            placeholder="Their response..."
+                            required
+                            rows="3"
+                        ></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="s2q3">What questions or concerns come to mind?</label>
+                        <textarea 
+                            id="s2q3" 
+                            name="s2q3" 
+                            placeholder="Their response..."
+                            required
+                            rows="3"
+                        ></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="s2q4">What are you missing about this problem?</label>
+                        <textarea 
+                            id="s2q4" 
+                            name="s2q4" 
+                            placeholder="Their response..."
+                            required
+                            rows="3"
+                        ></textarea>
+                    </div>
+                </section>
+
+                <!-- Action Buttons -->
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">Save Problem and Feedback</button>
+                    <button type="reset" class="btn btn-secondary">Clear Form</button>
+                </div>
+            </form>
+
+            <!-- Saved Feedback Output -->
+            <section id="savedFeedbackSection" class="hidden">
+                <h2>Collected Feedback</h2>
+                <div id="savedFeedbackList" class="feedback-list"></div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 AI Founders Toolkit. Collect, learn, iterate.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
