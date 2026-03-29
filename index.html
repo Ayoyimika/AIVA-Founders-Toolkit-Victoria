@@ -13,125 +13,197 @@
             <p class="subtitle">Start to collect feedback on my problem.</p>
         </header>
 
+        <!-- Tab Navigation -->
+        <nav class="tab-nav">
+            <button class="tab-button active" data-tab="feedback">Problem Feedback</button>
+            <button class="tab-button" data-tab="tracker">Stakeholder Tracker</button>
+        </nav>
+
         <main>
-            <form id="feedbackForm">
-                <!-- Problem Statement Section -->
-                <section class="form-section">
-                    <h2>My Business Problem</h2>
-                    <div class="form-group">
-                        <label for="problem">Describe your business problem</label>
-                        <input 
-                            type="text"
-                            id="problem" 
-                            name="problem" 
-                            placeholder="Describe the problem you're solving..."
-                            required
-                        />
+            <!-- Problem Feedback Tab -->
+            <div id="feedback-tab" class="tab-content active">
+                <form id="feedbackForm">
+                    <!-- Problem Statement Section -->
+                    <section class="form-section">
+                        <h2>My Business Problem</h2>
+                        <div class="form-group">
+                            <label for="problem">Describe your business problem</label>
+                            <input 
+                                type="text"
+                                id="problem" 
+                                name="problem" 
+                                placeholder="Describe the problem you're solving..."
+                                required
+                            />
+                        </div>
+                    </section>
+
+                    <!-- Stakeholder 1 Section -->
+                    <section class="form-section">
+                        <h2>Stakeholder 1 Feedback</h2>
+                        <div class="form-group">
+                            <label for="s1q1">Does this problem resonate with them?</label>
+                            <input 
+                                type="text"
+                                id="s1q1" 
+                                name="s1q1" 
+                                placeholder="Their response..."
+                                required
+                            />
+                        </div>
+                        <div class="form-group">
+                            <label for="s1q2">What aspects do they think matter most?</label>
+                            <input 
+                                type="text"
+                                id="s1q2" 
+                                name="s1q2" 
+                                placeholder="Their response..."
+                                required
+                            />
+                        </div>
+                        <div class="form-group">
+                            <label for="s1q3">What questions or concerns come to mind?</label>
+                            <input 
+                                type="text"
+                                id="s1q3" 
+                                name="s1q3" 
+                                placeholder="Their response..."
+                                required
+                            />
+                        </div>
+                        <div class="form-group">
+                            <label for="s1q4">What are you missing about this problem?</label>
+                            <input 
+                                type="text"
+                                id="s1q4" 
+                                name="s1q4" 
+                                placeholder="Their response..."
+                                required
+                            />
+                        </div>
+                    </section>
+
+                    <!-- Stakeholder 2 Section -->
+                    <section class="form-section">
+                        <h2>Stakeholder 2 Feedback</h2>
+                        <div class="form-group">
+                            <label for="s2q1">Does this problem resonate with them?</label>
+                            <input 
+                                type="text"
+                                id="s2q1" 
+                                name="s2q1" 
+                                placeholder="Their response..."
+                                required
+                            />
+                        </div>
+                        <div class="form-group">
+                            <label for="s2q2">What aspects do they think matter most?</label>
+                            <input 
+                                type="text"
+                                id="s2q2" 
+                                name="s2q2" 
+                                placeholder="Their response..."
+                                required
+                            />
+                        </div>
+                        <div class="form-group">
+                            <label for="s2q3">What questions or concerns come to mind?</label>
+                            <input 
+                                type="text"
+                                id="s2q3" 
+                                name="s2q3" 
+                                placeholder="Their response..."
+                                required
+                            />
+                        </div>
+                        <div class="form-group">
+                            <label for="s2q4">What are you missing about this problem?</label>
+                            <input 
+                                type="text"
+                                id="s2q4" 
+                                name="s2q4" 
+                                placeholder="Their response..."
+                                required
+                            />
+                        </div>
+                    </section>
+
+                    <!-- Action Buttons -->
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Save Problem and Feedback</button>
+                        <button type="reset" class="btn btn-secondary">Clear Form</button>
                     </div>
+                </form>
+
+                <!-- Saved Feedback Output -->
+                <section id="savedFeedbackSection" class="hidden">
+                    <h2>Collected Feedback</h2>
+                    <div id="savedFeedbackList" class="feedback-list"></div>
+                </section>
+            </div>
+
+            <!-- Stakeholder Tracker Tab -->
+            <div id="tracker-tab" class="tab-content">
+                <section class="tracker-header">
+                    <h2>Stakeholder Tracker</h2>
+                    <p class="subtitle">Manage your interview research</p>
                 </section>
 
-                <!-- Stakeholder 1 Section -->
-                <section class="form-section">
-                    <h2>Stakeholder 1 Feedback</h2>
+                <form id="stakeholderForm" class="tracker-form">
                     <div class="form-group">
-                        <label for="s1q1">Does this problem resonate with them?</label>
+                        <label for="stakeholderName">Name</label>
                         <input 
                             type="text"
-                            id="s1q1" 
-                            name="s1q1" 
-                            placeholder="Their response..."
+                            id="stakeholderName" 
+                            name="stakeholderName" 
+                            placeholder="Enter stakeholder name..."
                             required
                         />
                     </div>
                     <div class="form-group">
-                        <label for="s1q2">What aspects do they think matter most?</label>
-                        <input 
-                            type="text"
-                            id="s1q2" 
-                            name="s1q2" 
-                            placeholder="Their response..."
-                            required
-                        />
+                        <label for="stakeholderType">Type</label>
+                        <select id="stakeholderType" name="stakeholderType" required>
+                            <option value="">Select type...</option>
+                            <option value="interview">Interview</option>
+                            <option value="survey">Survey</option>
+                            <option value="email">Email</option>
+                            <option value="text">Text</option>
+                        </select>
                     </div>
                     <div class="form-group">
-                        <label for="s1q3">What questions or concerns come to mind?</label>
-                        <input 
-                            type="text"
-                            id="s1q3" 
-                            name="s1q3" 
-                            placeholder="Their response..."
+                        <label for="keyFeedback">Key Feedback</label>
+                        <textarea 
+                            id="keyFeedback" 
+                            name="keyFeedback" 
+                            placeholder="Insights, concerns raised, what resonated..."
+                            rows="4"
                             required
-                        />
+                        ></textarea>
                     </div>
-                    <div class="form-group">
-                        <label for="s1q4">What are you missing about this problem?</label>
-                        <input 
-                            type="text"
-                            id="s1q4" 
-                            name="s1q4" 
-                            placeholder="Their response..."
-                            required
-                        />
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Add Stakeholder</button>
+                    </div>
+                </form>
+
+                <!-- Stakeholder Table -->
+                <section id="stakeholderTableSection" class="hidden">
+                    <h3>All Stakeholders</h3>
+                    <div class="table-container">
+                        <table id="stakeholderTable">
+                            <thead>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>Type</th>
+                                    <th>Key Feedback</th>
+                                    <th>Date Added</th>
+                                </tr>
+                            </thead>
+                            <tbody id="stakeholderTableBody">
+                            </tbody>
+                        </table>
                     </div>
                 </section>
-
-                <!-- Stakeholder 2 Section -->
-                <section class="form-section">
-                    <h2>Stakeholder 2 Feedback</h2>
-                    <div class="form-group">
-                        <label for="s2q1">Does this problem resonate with them?</label>
-                        <input 
-                            type="text"
-                            id="s2q1" 
-                            name="s2q1" 
-                            placeholder="Their response..."
-                            required
-                        />
-                    </div>
-                    <div class="form-group">
-                        <label for="s2q2">What aspects do they think matter most?</label>
-                        <input 
-                            type="text"
-                            id="s2q2" 
-                            name="s2q2" 
-                            placeholder="Their response..."
-                            required
-                        />
-                    </div>
-                    <div class="form-group">
-                        <label for="s2q3">What questions or concerns come to mind?</label>
-                        <input 
-                            type="text"
-                            id="s2q3" 
-                            name="s2q3" 
-                            placeholder="Their response..."
-                            required
-                        />
-                    </div>
-                    <div class="form-group">
-                        <label for="s2q4">What are you missing about this problem?</label>
-                        <input 
-                            type="text"
-                            id="s2q4" 
-                            name="s2q4" 
-                            placeholder="Their response..."
-                            required
-                        />
-                    </div>
-                </section>
-
-                <!-- Action Buttons -->
-                <div class="form-actions">
-                    <button type="submit" class="btn btn-primary">Save Problem and Feedback</button>
-                    <button type="reset" class="btn btn-secondary">Clear Form</button>
-                </div>
-            </form>
-
-            <!-- Saved Feedback Output -->
-            <section id="savedFeedbackSection" class="hidden">
-                <h2>Collected Feedback</h2>
-                <div id="savedFeedbackList" class="feedback-list"></div>
-            </section>
+            </div>
         </main>
 
         <footer>
