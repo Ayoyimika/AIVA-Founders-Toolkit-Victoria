@@ -17,6 +17,7 @@
         <nav class="tab-nav">
             <button class="tab-button active" data-tab="feedback">Problem Feedback</button>
             <button class="tab-button" data-tab="tracker">Stakeholder Tracker</button>
+            <button class="tab-button" data-tab="analyzer">Feedback Analyzer</button>
         </nav>
 
         <main>
@@ -202,6 +203,37 @@
                             </tbody>
                         </table>
                     </div>
+                </section>
+            </div>
+
+            <!-- Feedback Analyzer Tab -->
+            <div id="analyzer-tab" class="tab-content">
+                <section class="tracker-header">
+                    <h2>Feedback Analyzer</h2>
+                    <p class="subtitle">Find patterns across all your feedback</p>
+                </section>
+
+                <form id="analyzerForm" class="tracker-form">
+                    <div class="form-group">
+                        <label for="analyzerProblem">Problem</label>
+                        <input
+                            type="text"
+                            id="analyzerProblem"
+                            name="analyzerProblem"
+                            placeholder="Enter a problem statement..."
+                            required
+                        />
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" id="saveAnalyzerProblem" class="btn btn-secondary">Save Problem</button>
+                        <button type="button" id="analyzeFeedback" class="btn btn-primary">Analyze All Feedback</button>
+                    </div>
+                </form>
+
+                <section id="analyzerResultSection" class="hidden">
+                    <h3>Analysis Results</h3>
+                    <div id="analyzerResult" class="analysis-output"></div>
                 </section>
             </div>
         </main>

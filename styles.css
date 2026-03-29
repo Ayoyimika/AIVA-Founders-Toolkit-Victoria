@@ -363,6 +363,17 @@ select:focus {
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
 }
 
+.analysis-output {
+    border: 2px solid #e0e0e0;
+    background: #f8f9fa;
+    border-radius: 8px;
+    padding: 20px;
+    white-space: pre-wrap;
+    color: #333;
+    line-height: 1.6;
+    min-height: 180px;
+}
+
 #stakeholderTable {
     width: 100%;
     border-collapse: collapse;
